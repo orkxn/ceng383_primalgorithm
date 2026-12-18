@@ -80,11 +80,19 @@ The lines tagged with `//@name` comments are the ones that get highlighted.
 
 ## Team
 
-_TODO: names and roles (who did what)._
+| Member | Role |
+|---|---|
+| Orkun Keçeli | Prim core and tests, the web app (stages, step recorder, visualizer, guide). |
+| Nehir Aykır | _TODO: describe her part once the split is decided (for example learner testing, report sections, demo video)._ |
 
 ## AI tools used
 
-_TODO: for each tool its name, model/version and what it was used for. Keep the prompt log (see the project handout, Appendix B) from day 1._
+| Tool | Model / version | Used for |
+|---|---|---|
+| Claude Code (VS Code extension) | Claude Opus 5.5 and Claude Sonnet 5.5, as shown in the session | Writing and revising the code: Prim core, step recorder, React components, styles, test scripts. Writing the teaching text and quiz questions. Running the app in headless Chrome and reading screenshots to find visual and layout problems. Explaining the assignment. |
+
+What we checked ourselves: the Prim core against T1–T10 and our own tests (`npm test`); definitions, examples and quiz answers against the lecture notes; every screen in the browser.
+The prompt log and the exported conversations are listed in the report.
 
 ## Credits
 
