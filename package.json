@@ -1,0 +1,24 @@
+{
+  "name": "prim-teaching-app",
+  "version": "2.0.0",
+  "description": "A React app that teaches minimum spanning trees and Prim's algorithm (CENG383 Project II)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite --open /app.html",
+    "dev": "vite",
+    "build": "vite build && node scripts/publish.js",
+    "preview": "vite preview",
+    "test": "node tests/make_tests.js && node tests/run_tests.js && node tests/test_steps.js",
+    "prim": "node prim.js"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
